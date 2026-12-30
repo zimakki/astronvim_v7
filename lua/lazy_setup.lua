@@ -17,6 +17,7 @@ require("lazy").setup({
   -- Configure any other `lazy.nvim` configuration options here
   install = { colorscheme = { "catppuccin", "astrotheme", "habamax" } },
   ui = { backdrop = 100 },
+  rocks = { enabled = false }, -- no plugin here needs luarocks
   performance = {
     rtp = {
       -- disable some rtp plugins, add more to your liking

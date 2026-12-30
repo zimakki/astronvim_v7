@@ -36,6 +36,14 @@ return {
               return request(client, ...)
             end
           end,
+          -- nvim-lspconfig's list without the names Neovim has no filetype for.
+          -- stylua: ignore
+          filetypes = {
+            "astro", "blade", "clojure", "htmldjango", "eelixir", "elixir", "eruby", "haml", "handlebars",
+            "html", "htmlangular", "heex", "liquid", "markdown", "mustache", "php", "razor", "twig", "css",
+            "less", "postcss", "sass", "scss", "stylus", "javascript", "javascriptreact", "rescript",
+            "typescript", "typescriptreact", "vue", "svelte", "templ",
+          },
           init_options = {
             -- Keeping userLanguages to ensure intellisense still works
             userLanguages = {
