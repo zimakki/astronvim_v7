@@ -3,7 +3,7 @@
 
 return {
   {
-    -- Register Expert via the AstroNvim v6 `vim.lsp.config` API.
+    -- Register Expert via the `vim.lsp.config` API.
     -- AstroLSP applies capabilities/on_attach automatically and enables
     -- everything listed in `servers`.
     "AstroNvim/astrolsp",

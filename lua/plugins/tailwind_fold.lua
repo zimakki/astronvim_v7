@@ -16,7 +16,7 @@ return {
   },
   {
     -- Custom tailwindcss language server settings, migrated from the removed
-    -- lspconfig framework to the v6 `vim.lsp.config` API via AstroLSP.
+    -- lspconfig framework to the `vim.lsp.config` API via AstroLSP.
     "AstroNvim/astrolsp",
     ---@type AstroLSPOpts
     opts = {
